@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "note": "This is a high-overhead stress case, not a POD baseline. All costs, taxes and future states are illustrative inputs, not supplier quotes or Shopify accounting. The EUR 0.80 packaging input represents optional extra branding, not standard packaging. Only the #1001 item price, shipping charge and test order placement were observed.",
+  "monthly_forecast": { "name": "high-overhead stress case", "market": "US", "currency": "EUR", "delivered_scenario": "order-1001-us-delivered", "returned_scenario": "order-1001-us-return-alternative", "sessions": 3000, "carts": 160, "checkouts": 120, "orders": 100, "returns": 8, "fixed_overhead_minor": 120000 },
+  "scenarios": [
+    {
+      "id": "order-1001-us-delivered",
+      "order_ref": "#1001",
+      "source": "Observed Shopify test checkout amounts; all costs and later states simulated",
+      "market": "US",
+      "currency": "EUR",
+      "product": "Portal Mark / Stone / M",
+      "provider": "MOCK-POD",
+      "quantity": 1,
+      "stock_before": 20,
+      "restock_on_return": false,
+      "gross": { "product": 3900, "shipping": 714, "discount": 0, "tax_collected": 0 },
+      "refund": { "customer": 0, "tax": 0 },
+      "costs": { "production": 1600, "provider_shipping": 780, "packaging": 80, "payment": 150, "license": 0, "marketing": 800, "support": 50, "return_shipping": 0, "platform": 100 },
+      "events": [
+        { "at": "2026-11-04", "state": "placed_test", "note": "Observed in Shopify Admin; Test Payment Gateway" },
+        { "at": "2026-11-05", "state": "production_queued", "note": "Simulated provider job; no external request" },
+        { "at": "2026-11-06", "state": "in_production", "note": "Simulated print and quality check" },
+        { "at": "2026-11-08", "state": "shipped_simulated", "note": "Simulated tracking; no label purchased" },
+        { "at": "2026-11-12", "state": "delivered_simulated", "note": "Simulated delivery and closure" }
+      ]
+    },
+    {
+      "id": "order-1001-us-return-alternative",
+      "order_ref": "#1001 / alternative branch",
+      "source": "Alternative return scenario based on the same observed test checkout amounts",
+      "market": "US",
+      "currency": "EUR",
+      "product": "Portal Mark / Stone / M",
+      "provider": "MOCK-POD",
+      "quantity": 1,
+      "stock_before": 20,
+      "restock_on_return": false,
+      "gross": { "product": 3900, "shipping": 714, "discount": 0, "tax_collected": 0 },
+      "refund": { "customer": 4614, "tax": 0 },
+      "costs": { "production": 1600, "provider_shipping": 780, "packaging": 80, "payment": 150, "license": 0, "marketing": 800, "support": 300, "return_shipping": 900, "platform": 100 },
+      "events": [
+        { "at": "2026-11-04", "state": "placed_test", "note": "Observed test order placement only" },
+        { "at": "2026-11-05", "state": "production_queued", "note": "Simulated provider job" },
+        { "at": "2026-11-06", "state": "in_production", "note": "Simulated print" },
+        { "at": "2026-11-08", "state": "shipped_simulated", "note": "Simulated shipment" },
+        { "at": "2026-11-12", "state": "delivered_simulated", "note": "Simulated delivery" },
+        { "at": "2026-11-15", "state": "return_requested", "note": "Simulated damaged print; support case opened" },
+        { "at": "2026-11-19", "state": "returned_simulated", "note": "Simulated full refund and return freight" }
+      ]
+    },
+    {
+      "id": "es-portal-mark",
+      "order_ref": "SIM-ES-01",
+      "source": "Hypothetical Spanish market order; no Shopify checkout observed",
+      "market": "ES",
+      "currency": "EUR",
+      "product": "Portal Mark / Stone / M",
+      "provider": "MOCK-POD",
+      "quantity": 1,
+      "stock_before": 20,
+      "restock_on_return": false,
+      "gross": { "product": 3900, "shipping": 490, "discount": 0, "tax_collected": 762 },
+      "refund": { "customer": 0, "tax": 0 },
+      "costs": { "production": 1700, "provider_shipping": 500, "packaging": 80, "payment": 140, "license": 0, "marketing": 700, "support": 70, "return_shipping": 0, "platform": 100 },
+      "events": [
+        { "at": "2026-11-04", "state": "placed_test", "note": "Hypothetical checkout" },
+        { "at": "2026-11-05", "state": "production_queued", "note": "Simulated local provider job" },
+        { "at": "2026-11-06", "state": "in_production", "note": "Simulated print" },
+        { "at": "2026-11-07", "state": "shipped_simulated", "note": "Simulated transport" },
+        { "at": "2026-11-10", "state": "delivered_simulated", "note": "Simulated delivery" }
+      ]
+    },
+    {
+      "id": "de-new-game",
+      "order_ref": "SIM-DE-01",
+      "source": "Hypothetical German market order; no Shopify checkout observed",
+      "market": "DE",
+      "currency": "EUR",
+      "product": "New Game / Black / M",
+      "provider": "MOCK-POD",
+      "quantity": 1,
+      "stock_before": 20,
+      "restock_on_return": false,
+      "gross": { "product": 7900, "shipping": 690, "discount": 0, "tax_collected": 1371 },
+      "refund": { "customer": 0, "tax": 0 },
+      "costs": { "production": 3500, "provider_shipping": 700, "packaging": 100, "payment": 250, "license": 0, "marketing": 1200, "support": 80, "return_shipping": 0, "platform": 100 },
+      "events": [
+        { "at": "2026-11-04", "state": "placed_test", "note": "Hypothetical checkout" },
+        { "at": "2026-11-05", "state": "production_queued", "note": "Simulated EU provider job" },
+        { "at": "2026-11-07", "state": "in_production", "note": "Simulated print" },
+        { "at": "2026-11-09", "state": "shipped_simulated", "note": "Simulated transport" },
+        { "at": "2026-11-13", "state": "delivered_simulated", "note": "Simulated delivery" }
+      ]
+    },
+    {
+      "id": "uk-arcane-seal",
+      "order_ref": "SIM-UK-01",
+      "source": "Hypothetical UK local-currency order; the current Shopify test checkout still uses EUR",
+      "market": "GB",
+      "currency": "GBP",
+      "product": "Arcane Seal / Stone / M",
+      "provider": "MOCK-POD",
+      "quantity": 1,
+      "stock_before": 20,
+      "restock_on_return": false,
+      "gross": { "product": 6900, "shipping": 590, "discount": 0, "tax_collected": 1248 },
+      "refund": { "customer": 0, "tax": 0 },
+      "costs": { "production": 3100, "provider_shipping": 650, "packaging": 100, "payment": 225, "license": 0, "marketing": 1100, "support": 80, "return_shipping": 0, "platform": 100 },
+      "events": [
+        { "at": "2026-11-04", "state": "placed_test", "note": "Hypothetical GBP checkout" },
+        { "at": "2026-11-05", "state": "production_queued", "note": "Simulated UK provider job" },
+        { "at": "2026-11-07", "state": "in_production", "note": "Simulated print" },
+        { "at": "2026-11-09", "state": "shipped_simulated", "note": "Simulated transport" },
+        { "at": "2026-11-13", "state": "delivered_simulated", "note": "Simulated delivery" }
+      ]
+    }
+  ]
+}

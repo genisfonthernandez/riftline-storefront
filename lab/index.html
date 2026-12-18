@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <title>RIFTLINE — Visual direction lab</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    {"imports":{"three":"./vendor/three/three.module.js"}}
+  </script>
+  <script type="module" src="./main.js"></script>
+</head>
+<body data-mode="diorama">
+  <header class="topbar">
+    <a class="brand" href="#intro-title" aria-label="Riftline visual study">◇ RIFTLINE<span>.</span></a>
+    <span class="eyebrow">Visual direction study / 04</span>
+    <a class="back-link" href="#compare-title">Study notes ↗</a>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="kicker">Three ways into other worlds</p>
+        <h1 id="intro-title">One story.<br><em>Three surfaces.</em></h1>
+        <p>Compare how the same journey feels as a spatial diorama, a frame-led backdrop, and a field of emblems. Scroll each version, then switch modes without losing your place.</p>
+      </div>
+      <div class="mode-switch" role="group" aria-label="Visual treatment">
+        <button type="button" data-select-mode="diorama" aria-pressed="true"><span>01</span> Spatial mural</button>
+        <button type="button" data-select-mode="frames" aria-pressed="false"><span>02</span> Frame sequence</button>
+        <button type="button" data-select-mode="emblems" aria-pressed="false"><span>03</span> Emblem field</button>
+      </div>
+      <p class="hint">↓ Scroll to reveal the worlds</p>
+    </section>
+
+    <section class="story" id="story" aria-label="Scroll story comparison">
+      <div class="stage">
+        <div class="stage-backdrop" aria-hidden="true"></div>
+        <canvas id="frame-canvas" aria-hidden="true"></canvas>
+        <canvas id="world-canvas" aria-hidden="true"></canvas>
+        <div class="emblem-field" aria-hidden="true">
+          <span class="emblem emblem-one">◇<small>THE RIFT</small></span>
+          <span class="emblem emblem-two">✳<small>NEW GAME</small></span>
+          <span class="emblem emblem-three">✦<small>ARCANE</small></span>
+          <span class="emblem emblem-four">⌁<small>BEYOND</small></span>
+          <span class="emblem emblem-five">◈<small>PORTAL</small></span>
+        </div>
+        <div class="stage-grain" aria-hidden="true"></div>
+        <div class="stage-content">
+          <div class="side-index" aria-hidden="true"><span>01</span><div class="rail"><i></i></div><span>03</span></div>
+          <div class="world-copy" aria-live="off">
+            <p class="world-type">FANTASY / THE FIRST SIGNAL</p>
+            <h2>A world behind<br>the seam<span>.</span></h2>
+            <p class="world-desc">An emblem becomes an entrance. Follow it into the collection.</p>
+            <a class="world-cta" href="#compare-title">Explore the direction <span>↗</span></a>
+          </div>
+          <div class="stage-footer"><span id="current-mode">Spatial mural</span><span id="asset-status">Loading original GLB…</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="after-story" aria-labelledby="compare-title">
+      <p class="kicker">What this study answers</p>
+      <h2 id="compare-title">The effect should serve the collection.</h2>
+      <div class="criteria">
+        <article><span>01 / Spatial mural</span><h3>Depth and continuity</h3><p>A real GLB token and a camera path test the move from object to world. Final art will need commissioned models and lighting.</p></article>
+        <article><span>02 / Frame sequence</span><h3>Editorial rhythm</h3><p>Scroll selects a frame of original generated artwork. A real video or image sequence needs a separate decoding and load test.</p></article>
+        <article><span>03 / Emblem field</span><h3>Clarity with less weight</h3><p>Original symbols build recognition behind the copy. This mode leaves more room for product and loads with no video.</p></article>
+      </div>
+      <a href="#intro-title" class="bottom-cta">Compare again ↑</a>
+    </section>
+  </main>
+</body>
+</html>

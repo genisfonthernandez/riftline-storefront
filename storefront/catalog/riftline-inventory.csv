@@ -1,0 +1,73 @@
+﻿Handle,Title,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Option3 Name,Option3 Value,SKU,Location,On hand (current),On hand (new)
+portal-mark,Portal Mark,Color,Stone,Size,XS,,,RFT-PORTALMARK-STONE-XS,Shop location,0,20
+portal-mark,,Color,Stone,Size,S,,,RFT-PORTALMARK-STONE-S,Shop location,0,20
+portal-mark,,Color,Stone,Size,M,,,RFT-PORTALMARK-STONE-M,Shop location,0,20
+portal-mark,,Color,Stone,Size,L,,,RFT-PORTALMARK-STONE-L,Shop location,0,20
+portal-mark,,Color,Stone,Size,XL,,,RFT-PORTALMARK-STONE-XL,Shop location,0,20
+portal-mark,,Color,Stone,Size,XXL,,,RFT-PORTALMARK-STONE-XXL,Shop location,0,20
+portal-mark,,Color,Black,Size,XS,,,RFT-PORTALMARK-BLACK-XS,Shop location,0,20
+portal-mark,,Color,Black,Size,S,,,RFT-PORTALMARK-BLACK-S,Shop location,0,20
+portal-mark,,Color,Black,Size,M,,,RFT-PORTALMARK-BLACK-M,Shop location,0,20
+portal-mark,,Color,Black,Size,L,,,RFT-PORTALMARK-BLACK-L,Shop location,0,20
+portal-mark,,Color,Black,Size,XL,,,RFT-PORTALMARK-BLACK-XL,Shop location,0,20
+portal-mark,,Color,Black,Size,XXL,,,RFT-PORTALMARK-BLACK-XXL,Shop location,0,20
+beyond-the-frame,Beyond the Frame,Color,Ink,Size,XS,,,RFT-BEYONDTHEFRAME-INK-XS,Shop location,0,20
+beyond-the-frame,,Color,Ink,Size,S,,,RFT-BEYONDTHEFRAME-INK-S,Shop location,0,20
+beyond-the-frame,,Color,Ink,Size,M,,,RFT-BEYONDTHEFRAME-INK-M,Shop location,0,20
+beyond-the-frame,,Color,Ink,Size,L,,,RFT-BEYONDTHEFRAME-INK-L,Shop location,0,20
+beyond-the-frame,,Color,Ink,Size,XL,,,RFT-BEYONDTHEFRAME-INK-XL,Shop location,0,20
+beyond-the-frame,,Color,Ink,Size,XXL,,,RFT-BEYONDTHEFRAME-INK-XXL,Shop location,0,20
+beyond-the-frame,,Color,Plum,Size,XS,,,RFT-BEYONDTHEFRAME-PLUM-XS,Shop location,0,20
+beyond-the-frame,,Color,Plum,Size,S,,,RFT-BEYONDTHEFRAME-PLUM-S,Shop location,0,20
+beyond-the-frame,,Color,Plum,Size,M,,,RFT-BEYONDTHEFRAME-PLUM-M,Shop location,0,20
+beyond-the-frame,,Color,Plum,Size,L,,,RFT-BEYONDTHEFRAME-PLUM-L,Shop location,0,20
+beyond-the-frame,,Color,Plum,Size,XL,,,RFT-BEYONDTHEFRAME-PLUM-XL,Shop location,0,20
+beyond-the-frame,,Color,Plum,Size,XXL,,,RFT-BEYONDTHEFRAME-PLUM-XXL,Shop location,0,20
+save-point,Save Point,Color,Charcoal,Size,XS,,,RFT-SAVEPOINT-CHARCOAL-XS,Shop location,0,20
+save-point,,Color,Charcoal,Size,S,,,RFT-SAVEPOINT-CHARCOAL-S,Shop location,0,20
+save-point,,Color,Charcoal,Size,M,,,RFT-SAVEPOINT-CHARCOAL-M,Shop location,0,20
+save-point,,Color,Charcoal,Size,L,,,RFT-SAVEPOINT-CHARCOAL-L,Shop location,0,20
+save-point,,Color,Charcoal,Size,XL,,,RFT-SAVEPOINT-CHARCOAL-XL,Shop location,0,20
+save-point,,Color,Charcoal,Size,XXL,,,RFT-SAVEPOINT-CHARCOAL-XXL,Shop location,0,20
+save-point,,Color,Silver,Size,XS,,,RFT-SAVEPOINT-SILVER-XS,Shop location,0,20
+save-point,,Color,Silver,Size,S,,,RFT-SAVEPOINT-SILVER-S,Shop location,0,20
+save-point,,Color,Silver,Size,M,,,RFT-SAVEPOINT-SILVER-M,Shop location,0,20
+save-point,,Color,Silver,Size,L,,,RFT-SAVEPOINT-SILVER-L,Shop location,0,20
+save-point,,Color,Silver,Size,XL,,,RFT-SAVEPOINT-SILVER-XL,Shop location,0,20
+save-point,,Color,Silver,Size,XXL,,,RFT-SAVEPOINT-SILVER-XXL,Shop location,0,20
+new-game,New Game,Color,Ink,Size,XS,,,RFT-NEWGAME-INK-XS,Shop location,0,20
+new-game,,Color,Ink,Size,S,,,RFT-NEWGAME-INK-S,Shop location,0,20
+new-game,,Color,Ink,Size,M,,,RFT-NEWGAME-INK-M,Shop location,0,20
+new-game,,Color,Ink,Size,L,,,RFT-NEWGAME-INK-L,Shop location,0,20
+new-game,,Color,Ink,Size,XL,,,RFT-NEWGAME-INK-XL,Shop location,0,20
+new-game,,Color,Ink,Size,XXL,,,RFT-NEWGAME-INK-XXL,Shop location,0,20
+new-game,,Color,Rust,Size,XS,,,RFT-NEWGAME-RUST-XS,Shop location,0,20
+new-game,,Color,Rust,Size,S,,,RFT-NEWGAME-RUST-S,Shop location,0,20
+new-game,,Color,Rust,Size,M,,,RFT-NEWGAME-RUST-M,Shop location,0,20
+new-game,,Color,Rust,Size,L,,,RFT-NEWGAME-RUST-L,Shop location,0,20
+new-game,,Color,Rust,Size,XL,,,RFT-NEWGAME-RUST-XL,Shop location,0,20
+new-game,,Color,Rust,Size,XXL,,,RFT-NEWGAME-RUST-XXL,Shop location,0,20
+arcane-seal,Arcane Seal,Color,Bone,Size,XS,,,RFT-ARCANESEAL-BONE-XS,Shop location,0,20
+arcane-seal,,Color,Bone,Size,S,,,RFT-ARCANESEAL-BONE-S,Shop location,0,20
+arcane-seal,,Color,Bone,Size,M,,,RFT-ARCANESEAL-BONE-M,Shop location,0,20
+arcane-seal,,Color,Bone,Size,L,,,RFT-ARCANESEAL-BONE-L,Shop location,0,20
+arcane-seal,,Color,Bone,Size,XL,,,RFT-ARCANESEAL-BONE-XL,Shop location,0,20
+arcane-seal,,Color,Bone,Size,XXL,,,RFT-ARCANESEAL-BONE-XXL,Shop location,0,20
+arcane-seal,,Color,Olive,Size,XS,,,RFT-ARCANESEAL-OLIVE-XS,Shop location,0,20
+arcane-seal,,Color,Olive,Size,S,,,RFT-ARCANESEAL-OLIVE-S,Shop location,0,20
+arcane-seal,,Color,Olive,Size,M,,,RFT-ARCANESEAL-OLIVE-M,Shop location,0,20
+arcane-seal,,Color,Olive,Size,L,,,RFT-ARCANESEAL-OLIVE-L,Shop location,0,20
+arcane-seal,,Color,Olive,Size,XL,,,RFT-ARCANESEAL-OLIVE-XL,Shop location,0,20
+arcane-seal,,Color,Olive,Size,XXL,,,RFT-ARCANESEAL-OLIVE-XXL,Shop location,0,20
+last-kingdom,Last Kingdom,Color,Charcoal,Size,XS,,,RFT-LASTKINGDOM-CHARCOAL-XS,Shop location,0,20
+last-kingdom,,Color,Charcoal,Size,S,,,RFT-LASTKINGDOM-CHARCOAL-S,Shop location,0,20
+last-kingdom,,Color,Charcoal,Size,M,,,RFT-LASTKINGDOM-CHARCOAL-M,Shop location,0,20
+last-kingdom,,Color,Charcoal,Size,L,,,RFT-LASTKINGDOM-CHARCOAL-L,Shop location,0,20
+last-kingdom,,Color,Charcoal,Size,XL,,,RFT-LASTKINGDOM-CHARCOAL-XL,Shop location,0,20
+last-kingdom,,Color,Charcoal,Size,XXL,,,RFT-LASTKINGDOM-CHARCOAL-XXL,Shop location,0,20
+last-kingdom,,Color,Blue,Size,XS,,,RFT-LASTKINGDOM-BLUE-XS,Shop location,0,20
+last-kingdom,,Color,Blue,Size,S,,,RFT-LASTKINGDOM-BLUE-S,Shop location,0,20
+last-kingdom,,Color,Blue,Size,M,,,RFT-LASTKINGDOM-BLUE-M,Shop location,0,20
+last-kingdom,,Color,Blue,Size,L,,,RFT-LASTKINGDOM-BLUE-L,Shop location,0,20
+last-kingdom,,Color,Blue,Size,XL,,,RFT-LASTKINGDOM-BLUE-XL,Shop location,0,20
+last-kingdom,,Color,Blue,Size,XXL,,,RFT-LASTKINGDOM-BLUE-XXL,Shop location,0,20

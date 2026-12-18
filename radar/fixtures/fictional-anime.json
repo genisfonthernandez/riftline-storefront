@@ -1,0 +1,10 @@
+{
+  "media": [
+    {"id": 101, "title": {"english": "Glass Horizon"}, "trending": 120, "genres": ["Action", "Fantasy"], "tags": [{"name": "Found Family", "rank": 85, "isGeneralSpoiler": false, "isMediaSpoiler": false, "isAdult": false}]},
+    {"id": 102, "title": {"english": "Neon Orchard"}, "trending": 110, "genres": ["Action", "Sci-Fi"], "tags": [{"name": "Found Family", "rank": 80, "isGeneralSpoiler": false, "isMediaSpoiler": false, "isAdult": false}]},
+    {"id": 103, "title": {"english": "The Quiet Tower"}, "trending": 100, "genres": ["Fantasy", "Drama"], "tags": [{"name": "Magic", "rank": 90, "isGeneralSpoiler": false, "isMediaSpoiler": false, "isAdult": false}]},
+    {"id": 104, "title": {"english": "Signal North"}, "trending": 90, "genres": ["Sci-Fi", "Drama"], "tags": [{"name": "Space", "rank": 80, "isGeneralSpoiler": false, "isMediaSpoiler": false, "isAdult": false}]},
+    {"id": 105, "title": {"english": "Ash & Ember"}, "trending": 80, "genres": ["Action", "Fantasy"], "tags": [{"name": "Magic", "rank": 85, "isGeneralSpoiler": false, "isMediaSpoiler": false, "isAdult": false}]},
+    {"id": 106, "title": {"english": "Clockwork Bloom"}, "trending": 70, "genres": ["Drama", "Fantasy"], "tags": [{"name": "Hidden Twist", "rank": 99, "isGeneralSpoiler": false, "isMediaSpoiler": true, "isAdult": false}]}
+  ]
+}

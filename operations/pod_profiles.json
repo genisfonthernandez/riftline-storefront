@@ -1,0 +1,29 @@
+{
+  "note": "Illustrative US test-checkout profiles, not Printful quotes, actual tax advice, or a sales forecast. Customer paid EUR 39.00 plus EUR 7.14 shipping in Shopify test mode; all supplier, fee, return and overhead costs are hypothetical.",
+  "delivered_scenario": "order-1001-us-delivered",
+  "returned_scenario": "order-1001-us-return-alternative",
+  "monthly_funnel": { "sessions": 3000, "carts": 160, "checkouts": 120, "orders": 100, "returns": 8 },
+  "profiles": [
+    {
+      "id": "lean-organic",
+      "label": "POD with organic acquisition",
+      "fixed_overhead_minor": 5000,
+      "delivered_cost_overrides": { "packaging": 0, "marketing": 0, "support": 0, "platform": 0 },
+      "returned_cost_overrides": { "packaging": 0, "marketing": 0, "platform": 0 }
+    },
+    {
+      "id": "lean-paid",
+      "label": "POD with EUR 8 paid acquisition per order",
+      "fixed_overhead_minor": 5000,
+      "delivered_cost_overrides": { "packaging": 0, "support": 0, "platform": 0 },
+      "returned_cost_overrides": { "packaging": 0, "platform": 0 }
+    },
+    {
+      "id": "stress-original",
+      "label": "Earlier stress case with EUR 1,200 monthly fixed costs",
+      "fixed_overhead_minor": 120000,
+      "delivered_cost_overrides": {},
+      "returned_cost_overrides": {}
+    }
+  ]
+}

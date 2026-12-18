@@ -1,0 +1,29 @@
+# Product artwork and print files are not needed to build the storefront.
+production/
+tools/*.mjs
+
+# Local editor output and old visual capture.
+storefront/.agents/
+storefront/.claude/
+storefront/skills-lock.json
+storefront/threshold-preview.jpg
+storefront/public/rift-token.glb
+storefront/public/images/worlds/*
+!storefront/public/images/worlds/SOURCES.md
+!storefront/public/images/worlds/anime-user-art-2x.webp
+!storefront/public/images/worlds/gaming-elden-ring.jpg
+!storefront/public/images/worlds/fantasy-user-photo-3x.webp
+radar/data/
+.github/workflows/weekly-radar.yml
+
+# Credentials and generated files (also ignored within storefront/).
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/dist/
+**/build/
+**/__pycache__/
+**/*.log
+**/*.tsbuildinfo
+.tools/
