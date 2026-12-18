@@ -34,10 +34,10 @@ npx react-router typegen
 npx tsc --noEmit
 ```
 
-The ordinary build contains no local video clips. `npm run build:private-preview` enables the video texture and copies clips from the ignored `video-study/web/` folder. `video-clips.json` lists the required names. It fails if a clip is missing; the clips are intentionally outside Git. `npm run deploy:private-preview` targets an Oxygen preview and requires access to the linked Shopify store.
+The ordinary Hydrogen build uses a non-video treatment. `npm run build:private-preview` enables the video texture and copies full-quality clips from the ignored `video-study/web/` folder. `video-clips.json` lists the required names. It fails if a clip is missing. `npm run deploy:private-preview` targets an Oxygen preview and requires access to the linked Shopify store.
 
 The existing Oxygen preview requires an authorised Shopify login. It is not a public demo or a commercial storefront.
 
 ## Public portfolio demo
 
-`npm run build:demo` builds the read-only version published at [RIFTLINE on GitHub Pages](https://genisfonthernandez.github.io/riftline-storefront/). It reuses the home experience and product cards with a local catalog snapshot in `demo/catalog.json`. Its compressed previews live in `public/images/demo-products/`; orders, accounts and checkout are intentionally absent. The snapshot does not update automatically when Shopify products change.
+`npm run build:demo` builds the read-only version published at [RIFTLINE on GitHub Pages](https://genisfonthernandez.github.io/riftline-storefront/). It reuses the home experience, including the video texture, and product cards with a local catalog snapshot in `demo/catalog.json`. Its compressed clips live in `public/video-study/` and product previews in `public/images/demo-products/`; orders, accounts and checkout are intentionally absent. The snapshot does not update automatically when Shopify products change.

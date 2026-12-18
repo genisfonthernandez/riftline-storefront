@@ -9,6 +9,9 @@ export default defineConfig({
   base: "/riftline-storefront/",
   publicDir: fileURLToPath(new URL("../public", import.meta.url)),
   plugins: [tailwindcss()],
+  define: {
+    "import.meta.env.VITE_RIFTLINE_VIDEO_PREVIEW": JSON.stringify("1"),
+  },
   resolve: {
     alias: { "~": fileURLToPath(new URL("../app", import.meta.url)) },
   },

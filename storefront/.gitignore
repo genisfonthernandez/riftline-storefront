@@ -12,5 +12,4 @@ customer-account-graphql-env.d.ts
 
 # Local video material used for the unpublished lettering study.
 .video-tooling/
-video-study/
-public/video-study/
+/video-study/

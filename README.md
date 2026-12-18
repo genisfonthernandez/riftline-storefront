@@ -21,7 +21,7 @@ This public version lets you scroll through the 3D introduction, browse the shop
 - A responsive storefront with a scroll driven 3D RIFTLINE wordmark, a moving brand backdrop, and sections for Anime, Gaming and Fantasy.
 - A shop that reads products and collections from Shopify, with search, filters, sorting, product pages, variants and a cart.
 - A visual system that adapts to mobile screens and respects reduced motion settings. The 3D scene loads only when needed.
-- A private visual study that maps short video clips onto the faces of the 3D letters.
+- A video texture that maps short clips onto the faces of the 3D letters.
 - A small 3D laboratory, a deterministic trend radar and a simulated print on demand operations model developed alongside the storefront.
 
 The front end is **React Router, TypeScript, Shopify Hydrogen 2026-10, React Three Fiber and Three.js**. Shopify supplies the catalog, cart and checkout through its APIs; Printful was connected to the development store for product experiments. There is no custom payment processor or order database in this repository. Oxygen hosted a private preview of the Hydrogen app.
@@ -70,7 +70,7 @@ GitHub Actions runs the build, TypeScript check and Python tests for each push a
 
 ## Media and limits
 
-The normal build uses a non-video treatment for the 3D letters. The video version was a private design study: its third-party clips are not committed. The source code for the treatment is here, but the clips must be supplied locally for `npm run build:private-preview`. Several background logos and world images are third-party references. Their origins are recorded in [logo sources](storefront/public/images/brand-logos/SOURCES.md) and [world image sources](storefront/public/images/worlds/SOURCES.md). The marks and images remain the property of their respective owners; their presence here does not grant permission to reuse them.
+The public demo includes compressed, silent video clips inside the 3D letters. The ordinary Hydrogen build still uses a non-video treatment; `npm run build:private-preview` uses the full-quality local copies. The clips, several background logos and world images are third-party references. Their origins are recorded in [video sources](storefront/public/video-study/SOURCES.md), [logo sources](storefront/public/images/brand-logos/SOURCES.md) and [world image sources](storefront/public/images/worlds/SOURCES.md). The marks and media remain the property of their respective owners; their presence here does not grant permission to reuse them.
 
 The demo includes compressed product previews so it can be explored without access to the private Shopify store. It does not include credentials, customer records, orders or the large production print files. Its catalog is a snapshot; the actual Hydrogen storefront reads current products from Shopify.
 

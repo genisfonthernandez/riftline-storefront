@@ -145,7 +145,7 @@ function RiftWordmark({ progress, active }: { progress: number; active: boolean 
       const videos = Array.from({ length: row.panels }, () => {
         const video = document.createElement("video");
         let currentClip = takeClip();
-        video.src = `/video-study/${currentClip}.mp4`;
+        video.src = `${import.meta.env.BASE_URL}video-study/${currentClip}.mp4`;
         video.muted = true;
         video.playsInline = true;
         video.preload = "auto";
@@ -155,7 +155,7 @@ function RiftWordmark({ progress, active }: { progress: number; active: boolean 
         };
         const onEnded = () => {
           currentClip = takeClip(currentClip);
-          video.src = `/video-study/${currentClip}.mp4`;
+          video.src = `${import.meta.env.BASE_URL}video-study/${currentClip}.mp4`;
           video.load();
           void video.play().catch(() => {});
         };

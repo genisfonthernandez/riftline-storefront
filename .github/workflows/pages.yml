@@ -33,6 +33,8 @@ jobs:
         working-directory: storefront
       - run: npm run build:demo
         working-directory: storefront
+      - run: node tools/check-demo-media.mjs
+        working-directory: storefront
       - name: Support direct links to product and collection pages
         run: cp storefront/dist/demo/index.html storefront/dist/demo/404.html
       - uses: actions/configure-pages@v5
