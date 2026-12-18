@@ -1,0 +1,7 @@
+{
+  "extends": "../tsconfig.json",
+  "include": ["../env.d.ts", "../app/standard-actions.d.ts", "main.tsx", "vite.config.ts", "../.react-router/types/**/*"],
+  "compilerOptions": {
+    "incremental": false
+  }
+}

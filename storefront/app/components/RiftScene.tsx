@@ -26,7 +26,7 @@ type VideoRow = {
 };
 
 function RiftWordmark({ progress, active }: { progress: number; active: boolean }) {
-  const font = useLoader(FontLoader, "/fonts/helvetiker_bold.typeface.json");
+  const font = useLoader(FontLoader, `${import.meta.env.BASE_URL}fonts/helvetiker_bold.typeface.json`);
   const letters = useRef<Array<Mesh | null>>([]);
   const videoRows = useRef<VideoRow[]>([]);
   const videoDirty = useRef(true);

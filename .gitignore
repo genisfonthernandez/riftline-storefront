@@ -4,6 +4,8 @@ tools/*.mjs
 
 # Local editor output and old visual capture.
 storefront/.agents/
+storefront/AGENTS.md
+storefront/CLAUDE.md
 storefront/.claude/
 storefront/skills-lock.json
 storefront/threshold-preview.jpg
@@ -17,6 +19,7 @@ radar/data/
 .github/workflows/weekly-radar.yml
 
 # Credentials and generated files (also ignored within storefront/).
+.portfolio-index*
 **/.env
 **/.env.*
 !**/.env.example

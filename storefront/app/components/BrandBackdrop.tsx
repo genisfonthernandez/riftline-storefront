@@ -73,9 +73,9 @@ export function BrandBackdrop({ ambient = false, light = false }: { ambient?: bo
                     {mark.image ? mark.maskImage ? (
                       <span
                         className={`rift-brand-logo-mask${mark.label === "World of Warcraft" ? " rift-brand-logo-wow" : ""}`}
-                        style={{ maskImage: `url("${mark.image}")`, WebkitMaskImage: `url("${mark.image}")` }}
+                        style={{ maskImage: `url("${import.meta.env.BASE_URL}${mark.image.slice(1)}")`, WebkitMaskImage: `url("${import.meta.env.BASE_URL}${mark.image.slice(1)}")` }}
                       />
-                    ) : <img src={mark.image} alt="" className={[mark.preserveDetail && "rift-brand-logo-detail", mark.largeImage && "rift-brand-logo-large"].filter(Boolean).join(" ") || undefined} decoding="async" /> : mark.label}
+                    ) : <img src={`${import.meta.env.BASE_URL}${mark.image.slice(1)}`} alt="" className={[mark.preserveDetail && "rift-brand-logo-detail", mark.largeImage && "rift-brand-logo-large"].filter(Boolean).join(" ") || undefined} decoding="async" /> : mark.label}
                   </span>
                 ))}
               </div>

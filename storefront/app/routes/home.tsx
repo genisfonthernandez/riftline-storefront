@@ -151,7 +151,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
         <div className={`rift-world-grid ${openWorld ? `has-selection selected-${openWorld.toLowerCase()}` : ""}`}>
           {worldCards.map((item, index) => (
             <article className={`rift-world-card world-${item.name.toLowerCase()} ${openWorld === item.name ? "is-selected" : ""}`} key={item.name}>
-              <img className="rift-world-art" src={item.image} alt="" loading="lazy" decoding="async" />
+              <img className="rift-world-art" src={`${import.meta.env.BASE_URL}${item.image.slice(1)}`} alt="" loading="lazy" decoding="async" />
               <button type="button" className="rift-world-trigger" aria-expanded={openWorld === item.name} aria-controls={`world-${item.name.toLowerCase()}-story`} onClick={() => setOpenWorld((current) => current === item.name ? null : item.name)}>
                 <span className="rift-world-index">0{index + 1} / RIFTLINE WORLDS</span>
                 <span className="rift-world-card-bottom"><span className="rift-world-line">{item.line}</span><span className="rift-world-name">{item.name}<span aria-hidden="true">{openWorld === item.name ? "−" : "+"}</span></span><span className="rift-world-summary">{item.detail}</span></span>

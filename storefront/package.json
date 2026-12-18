@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "react-router build",
+    "build:demo": "vite build --config demo/vite.config.ts",
     "build:private-preview": "node tools/build-private-preview.mjs",
     "deploy": "shopify hydrogen deploy --assets-dir dist/client --worker-dir dist/server",
     "deploy:private-preview": "shopify hydrogen deploy --preview --force --build-command \"npm run build:private-preview\" --assets-dir dist/client --worker-dir dist/server",

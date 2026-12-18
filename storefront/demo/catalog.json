@@ -1,0 +1,629 @@
+[
+  {
+    "handle": "edward-elric-alchemy-graphic-tee",
+    "title": "Edward Elric",
+    "description": "Edward Elric graphic tee from the Fullmetal Alchemist design study.",
+    "tags": [
+      "Alchemy",
+      "Collection:Fullmetal Alchemist",
+      "Edward Elric",
+      "Franchise:Fullmetal Alchemist",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Manga",
+      "Style:Loud",
+      "World:Anime"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/edward-elric-alchemy-graphic-tee-back.webp",
+      "altText": "Edward Elric, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/edward-elric-alchemy-graphic-tee-back.webp",
+          "altText": "Edward Elric, back design preview"
+        },
+        {
+          "url": "/images/demo-products/edward-elric-alchemy-graphic-tee-front.webp",
+          "altText": "Edward Elric, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "truth-tree-of-life-graphic-tee",
+    "title": "Truth",
+    "description": "Truth graphic tee from the Fullmetal Alchemist design study.",
+    "tags": [
+      "Alchemy",
+      "Collection:Fullmetal Alchemist",
+      "Franchise:Fullmetal Alchemist",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Manga",
+      "Style:Loud",
+      "Tree of Life",
+      "Truth",
+      "World:Anime"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/truth-tree-of-life-graphic-tee-back.webp",
+      "altText": "Truth, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/truth-tree-of-life-graphic-tee-back.webp",
+          "altText": "Truth, back design preview"
+        },
+        {
+          "url": "/images/demo-products/truth-tree-of-life-graphic-tee-front.webp",
+          "altText": "Truth, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "homunculus-ouroboros-graphic-tee",
+    "title": "Homunculus",
+    "description": "Homunculus graphic tee from the Fullmetal Alchemist design study.",
+    "tags": [
+      "Collection:Fullmetal Alchemist",
+      "Franchise:Fullmetal Alchemist",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Homunculus",
+      "Manga",
+      "Ouroboros",
+      "Style:Loud",
+      "World:Anime"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/homunculus-ouroboros-graphic-tee-back.webp",
+      "altText": "Homunculus, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/homunculus-ouroboros-graphic-tee-back.webp",
+          "altText": "Homunculus, back design preview"
+        },
+        {
+          "url": "/images/demo-products/homunculus-ouroboros-graphic-tee-front.webp",
+          "altText": "Homunculus, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "alphonse-elric-armour-graphic-tee",
+    "title": "Alphonse Elric",
+    "description": "Alphonse Elric graphic tee from the Fullmetal Alchemist design study.",
+    "tags": [
+      "Alchemy",
+      "Alphonse Elric",
+      "Collection:Fullmetal Alchemist",
+      "Franchise:Fullmetal Alchemist",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Manga",
+      "Style:Loud",
+      "World:Anime"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/alphonse-elric-armour-graphic-tee-back.webp",
+      "altText": "Alphonse Elric, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/alphonse-elric-armour-graphic-tee-back.webp",
+          "altText": "Alphonse Elric, back design preview"
+        },
+        {
+          "url": "/images/demo-products/alphonse-elric-armour-graphic-tee-front.webp",
+          "altText": "Alphonse Elric, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "malenia-graphic-tee",
+    "title": "Malenia",
+    "description": "Malenia graphic tee from the Elden Ring design study.",
+    "tags": [
+      "Collection:Elden Ring",
+      "Franchise:Elden Ring",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Malenia",
+      "Style:Loud",
+      "World:Fantasy",
+      "World:Gaming"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/malenia-graphic-tee-back.webp",
+      "altText": "Malenia, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/malenia-graphic-tee-back.webp",
+          "altText": "Malenia, back design preview"
+        },
+        {
+          "url": "/images/demo-products/malenia-graphic-tee-front.webp",
+          "altText": "Malenia, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "radahn-graphic-tee",
+    "title": "Radahn",
+    "description": "Radahn graphic tee from the Elden Ring design study.",
+    "tags": [
+      "Collection:Elden Ring",
+      "Franchise:Elden Ring",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Radahn",
+      "Style:Loud",
+      "World:Fantasy",
+      "World:Gaming"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/radahn-graphic-tee-back.webp",
+      "altText": "Radahn, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/radahn-graphic-tee-back.webp",
+          "altText": "Radahn, back design preview"
+        },
+        {
+          "url": "/images/demo-products/radahn-graphic-tee-front.webp",
+          "altText": "Radahn, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "tarnished-graphic-tee",
+    "title": "Tarnished",
+    "description": "Tarnished graphic tee from the Elden Ring design study.",
+    "tags": [
+      "Collection:Elden Ring",
+      "Franchise:Elden Ring",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Style:Loud",
+      "Tarnished",
+      "World:Fantasy",
+      "World:Gaming"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/tarnished-graphic-tee-back.webp",
+      "altText": "Tarnished, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/tarnished-graphic-tee-back.webp",
+          "altText": "Tarnished, back design preview"
+        },
+        {
+          "url": "/images/demo-products/tarnished-graphic-tee-front.webp",
+          "altText": "Tarnished, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "radagon-graphic-tee",
+    "title": "Radagon",
+    "description": "Radagon graphic tee from the Elden Ring design study.",
+    "tags": [
+      "Collection:Elden Ring",
+      "Franchise:Elden Ring",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Radagon",
+      "Style:Loud",
+      "World:Fantasy",
+      "World:Gaming"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/radagon-graphic-tee-back.webp",
+      "altText": "Radagon, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/radagon-graphic-tee-back.webp",
+          "altText": "Radagon, back design preview"
+        },
+        {
+          "url": "/images/demo-products/radagon-graphic-tee-front.webp",
+          "altText": "Radagon, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "18.50",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "bloodborne-monochrome-graphic-tee",
+    "title": "Monochrome",
+    "description": "Monochrome graphic tee from the Bloodborne design study.",
+    "tags": [
+      "Collection:Bloodborne",
+      "Franchise:Bloodborne",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Hunter's Mark",
+      "Monochrome",
+      "Style:Loud",
+      "World:Fantasy",
+      "World:Gaming"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/bloodborne-monochrome-graphic-tee-back.webp",
+      "altText": "Monochrome, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/bloodborne-monochrome-graphic-tee-back.webp",
+          "altText": "Monochrome, back design preview"
+        },
+        {
+          "url": "/images/demo-products/bloodborne-monochrome-graphic-tee-front.webp",
+          "altText": "Monochrome, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "bloodborne-eyes-graphic-tee",
+    "title": "Eyes",
+    "description": "Eyes graphic tee from the Bloodborne design study.",
+    "tags": [
+      "Collection:Bloodborne",
+      "Eyes",
+      "Franchise:Bloodborne",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Hunter's Mark",
+      "Style:Loud",
+      "World:Fantasy",
+      "World:Gaming"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/bloodborne-eyes-graphic-tee-back.webp",
+      "altText": "Eyes, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/bloodborne-eyes-graphic-tee-back.webp",
+          "altText": "Eyes, back design preview"
+        },
+        {
+          "url": "/images/demo-products/bloodborne-eyes-graphic-tee-front.webp",
+          "altText": "Eyes, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "bloodborne-plague-doctor-graphic-tee",
+    "title": "Plague Doctor",
+    "description": "Plague Doctor graphic tee from the Bloodborne design study.",
+    "tags": [
+      "Collection:Bloodborne",
+      "Franchise:Bloodborne",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Hunter's Mark",
+      "Plague Doctor",
+      "Style:Loud",
+      "World:Fantasy",
+      "World:Gaming"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/bloodborne-plague-doctor-graphic-tee-back.webp",
+      "altText": "Plague Doctor, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/bloodborne-plague-doctor-graphic-tee-back.webp",
+          "altText": "Plague Doctor, back design preview"
+        },
+        {
+          "url": "/images/demo-products/bloodborne-plague-doctor-graphic-tee-front.webp",
+          "altText": "Plague Doctor, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "sekiro-duel-graphic-tee",
+    "title": "Duel",
+    "description": "Duel graphic tee from the Sekiro design study.",
+    "tags": [
+      "Collection:Sekiro",
+      "Duel",
+      "Franchise:Sekiro",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Shinobi",
+      "Style:Loud",
+      "World:Fantasy",
+      "World:Gaming"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/sekiro-duel-graphic-tee-back.webp",
+      "altText": "Duel, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/sekiro-duel-graphic-tee-back.webp",
+          "altText": "Duel, back design preview"
+        },
+        {
+          "url": "/images/demo-products/sekiro-duel-graphic-tee-front.webp",
+          "altText": "Duel, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "sekiro-hesitation-graphic-tee",
+    "title": "Hesitation",
+    "description": "Hesitation graphic tee from the Sekiro design study.",
+    "tags": [
+      "Collection:Sekiro",
+      "Franchise:Sekiro",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Hesitation",
+      "Shinobi",
+      "Style:Loud",
+      "World:Fantasy",
+      "World:Gaming"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/sekiro-hesitation-graphic-tee-back.webp",
+      "altText": "Hesitation, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/sekiro-hesitation-graphic-tee-back.webp",
+          "altText": "Hesitation, back design preview"
+        },
+        {
+          "url": "/images/demo-products/sekiro-hesitation-graphic-tee-front.webp",
+          "altText": "Hesitation, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  {
+    "handle": "sekiro-demon-of-hatred-graphic-tee",
+    "title": "Demon of Hatred",
+    "description": "Demon of Hatred graphic tee from the Sekiro design study.",
+    "tags": [
+      "Collection:Sekiro",
+      "Demon of Hatred",
+      "Franchise:Sekiro",
+      "Front and Back Print",
+      "Graphic Tee",
+      "Shinobi",
+      "Style:Loud",
+      "World:Fantasy",
+      "World:Gaming"
+    ],
+    "featuredImage": {
+      "url": "/images/demo-products/sekiro-demon-of-hatred-graphic-tee-back.webp",
+      "altText": "Demon of Hatred, back design preview"
+    },
+    "images": {
+      "nodes": [
+        {
+          "url": "/images/demo-products/sekiro-demon-of-hatred-graphic-tee-back.webp",
+          "altText": "Demon of Hatred, back design preview"
+        },
+        {
+          "url": "/images/demo-products/sekiro-demon-of-hatred-graphic-tee-front.webp",
+          "altText": "Demon of Hatred, front design preview"
+        }
+      ]
+    },
+    "availableForSale": true,
+    "priceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    },
+    "compareAtPriceRange": {
+      "minVariantPrice": {
+        "amount": "19.00",
+        "currencyCode": "EUR"
+      }
+    }
+  }
+]
